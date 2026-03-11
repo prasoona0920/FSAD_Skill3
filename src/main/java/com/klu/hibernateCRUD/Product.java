@@ -19,11 +19,11 @@ public class Product {
     private double price;
     private int quantity;
 
-    // --- Default constructor ---
+  
     public Product() {
     }
 
-    // --- Parameterized constructor ---
+ 
     public Product(String name, String description, double price, int quantity) {
         this.name = name;
         this.description = description;
@@ -31,7 +31,7 @@ public class Product {
         this.quantity = quantity;
     }
 
-    // --- Getters and Setters ---
+
     public int getId() {
         return id;
     }
@@ -72,7 +72,7 @@ public class Product {
         this.quantity = quantity;
     }
 
-    // Optional: toString() for easy printing
+    
     @Override
     public String toString() {
         return "Product [id=" + id + ", name=" + name + ", description=" + description +
